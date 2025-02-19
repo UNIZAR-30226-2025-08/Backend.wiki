@@ -34,9 +34,13 @@ Antes de ejecutar las pruebas, asegúrate de tener instalado lo siguiente:
 
 Si no tienes Node.js instalado, puedes descargarlo desde [aquí](https://nodejs.org/).
 
-## ⚙️ Configuración inicial para Windows
+### ⚙️ Configuración inicial para Windows
 Sigue los siguientes pasos:
-En Windows, abre PowerShell (ejecutándolo como Administrador).
-Permitir ejecución de scripts en PowerShell: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. Si se solicita confirmación, presiona "A" (Yes to All).
-Instala Jest como dependencia de desarrollo: ejecuta este comando en la raíz del proyecto. `npm install --save-dev jest`
+1. En Windows, abre PowerShell (ejecutándolo como Administrador).
+2. Permitir ejecución de scripts en PowerShell: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. Si se solicita confirmación, presiona "A" (Yes to All).
+3. Instala Jest como dependencia de desarrollo: ejecuta este comando en la raíz del proyecto. `npm install --save-dev jest`
 
+### ▶️ Ejecutar las Pruebas
+Una vez que Jest está instalado y configurado, ejecuta las pruebas con: `npx jest`
+
+Si solo quieres ejecutar un test específico, usa: `npx jest miTestEspcifico.js` donde miTestEspcifico.js es el fichero de test que deseas probar.
