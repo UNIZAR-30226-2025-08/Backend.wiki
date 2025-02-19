@@ -37,7 +37,7 @@ Si no tienes Node.js instalado, puedes descargarlo desde [aquí](https://nodejs.
 ### ⚙️ Configuración inicial para Windows
 Sigue los siguientes pasos:
 1. En Windows, abre PowerShell (ejecutándolo como Administrador).
-2. Permitir ejecución de scripts en PowerShell: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. Si se solicita confirmación, presiona "A" (Yes to All).
+2. Permitir ejecución de scripts en PowerShell: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. Si se solicita confirmación, presiona "O" (Sí a todo).
 3. Instala Jest como dependencia de desarrollo: ejecuta este comando en la raíz del proyecto. `npm install --save-dev jest`
 
 ### ▶️ Ejecutar las Pruebas
