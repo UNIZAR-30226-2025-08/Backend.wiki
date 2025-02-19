@@ -22,3 +22,21 @@ Gestión de Errores y Logs
 Pruebas y Deploy
 
 Colaboración y Contribución
+
+
+# 🧪 Ejecución de Pruebas en testGame.js con Jest
+**Requisitos Previos**
+
+Antes de ejecutar las pruebas, asegúrate de tener instalado lo siguiente:
+
+* Node.js (recomendado: última versión estable)
+* npm (viene incluido con Node.js, es el administrador de paquetes de Node.js)
+
+Si no tienes Node.js instalado, puedes descargarlo desde [aquí](https://nodejs.org/).
+
+## ⚙️ Configuración inicial para Windows
+Sigue los siguientes pasos:
+En Windows, abre PowerShell (ejecutándolo como Administrador).
+Permitir ejecución de scripts en PowerShell: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. Si se solicita confirmación, presiona "A" (Yes to All).
+Instala Jest como dependencia de desarrollo: ejecuta este comando en la raíz del proyecto. `npm install --save-dev jest`
+
