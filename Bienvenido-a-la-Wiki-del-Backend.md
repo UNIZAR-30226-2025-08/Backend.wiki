@@ -53,5 +53,5 @@ Para acceder a la base de datos compartida, sigue estos pasos:
 1. Crea una cuenta en [Neon](https://neon.tech/). Se recomienda registrarse con el correo de la Universidad de Zaragoza.
 2. Solicita por privado a `870313@unizar.es` una invitación al proyecto de Neon donde se encuentra la base de datos.
 
-### Importante  
+### ⚠️ Importante  
 Antes de realizar cualquier cambio en la base de datos, por favor, avisa a algún miembro del equipo de Backend.
