@@ -1,4 +1,4 @@
-¡Bienvenido al repositorio del backend de UNIZAR-30226-2025-08! Aquí encontrarás toda la documentación necesaria para comprender la arquitectura, configuración y desarrollo de la API y servicios relacionados.
+¡Bienvenido al repositorio del Backend de UNIZAR-30226-2025-08! Aquí encontrarás toda la documentación necesaria para comprender la arquitectura, configuración y desarrollo de la API y servicios relacionados.
 
 #  📌 Índice
 Introducción
@@ -24,7 +24,7 @@ Pruebas y Deploy
 Colaboración y Contribución
 
 
-# 🧪 Ejecución de Pruebas en testGame.js con Jest
+# 🧪 Ejecución de pruebas en testGame.js con Jest
 **Requisitos Previos**
 
 Antes de ejecutar las pruebas, asegúrate de tener instalado lo siguiente:
@@ -44,3 +44,14 @@ Sigue los siguientes pasos:
 Una vez que Jest está instalado y configurado, ejecuta las pruebas con: `npx jest`
 
 Si solo quieres ejecutar un test específico, usa: `npx jest miTestEspcifico.js` donde miTestEspcifico.js es el fichero de test que deseas probar.
+
+
+# 🛢️ Acceso a la base de datos compartida
+
+Para acceder a la base de datos compartida, sigue estos pasos:
+
+1. Crea una cuenta en [Neon](https://neon.tech/). Se recomienda registrarse con el correo de la Universidad de Zaragoza.
+2. Solicita por privado a `870313@unizar.es` una invitación al proyecto de Neon donde se encuentra la base de datos.
+
+### Importante  
+Antes de realizar cualquier cambio en la base de datos, por favor, avisa a algún miembro del equipo de Backend.
